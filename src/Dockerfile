@@ -1,4 +1,4 @@
-FROM php:8.2.29-fpm@sha256:51f07dca382e17bba500c7c029c0fb867e18bcb6cad991fddb021c4f56a0dcef as base
+FROM php:8.3.38-fpm@sha256:5f33ec8bfa2e3f3682fde149f4e3dc27295345ff4756b7d12614e2444a6a1e8e as base
 
 ENV COMPOSER_HOME=/tmp/composer
 
